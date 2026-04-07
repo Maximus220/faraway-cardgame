@@ -6,8 +6,9 @@ const port = process.env.PORT || 8080;
 // const cors = require("cors");
 
 var io = new Server(server, {
+  path: "/faraway-game/socket.io",
   cors: {
-    origin: "http://localhost:5173",
+    origin: true,
     credentials: true
   }
 });

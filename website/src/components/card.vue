@@ -24,8 +24,8 @@ export default{
 <template>
     <div class="card">
         <div v-if="!isPlaceholder">
-            <img :src="'../../'+(isSanctuary?'sanctuary/':'region/')+'tile'+(isSanctuary?String(id+1).padStart(3, '0'):String(id).padStart(3, '0'))+'.jpg'" v-if="!isFlipped" @click="cardClicked" :class="{'sanctuary':isSanctuary}" />
-            <img src="../../flipped.jpg" v-else/>
+            <img :src="$base+(isSanctuary?'sanctuary/':'region/')+'tile'+(isSanctuary?String(id+1).padStart(3, '0'):String(id).padStart(3, '0'))+'.jpg'" v-if="!isFlipped" @click="cardClicked" :class="{'sanctuary':isSanctuary}" />
+            <img :src="$base+'flipped.jpg'" v-else/>
         
         </div>
         <div class="placeHolder" v-else>

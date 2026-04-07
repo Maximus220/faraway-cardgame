@@ -5,6 +5,7 @@ import router from './router.js';
 import './assets/base.css'
 
 let vue = createApp(App)
+vue.config.globalProperties.$base = import.meta.env.BASE_URL;
 vue.use(router).mount('body');
 router.app = vue;
 

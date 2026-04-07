@@ -129,7 +129,7 @@ export default{
             
             <div class="room">
                 <h2>Room: {{ roomId }}</h2>
-                <img class="smallImg" @click="copyUrl" src="../../clipboard.svg" />
+                <img class="smallImg" @click="copyUrl" :src="$base+'clipboard.svg'" />
             </div>
 
             <div class="btn" @click="leaveRoom">Leave room</div>
